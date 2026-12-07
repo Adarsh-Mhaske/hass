@@ -1,0 +1,38 @@
+{
+  "cli": {
+    "version": ">= 5.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://dzhpsqwiwohztmurxqxb.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR6aHBzcXdpd29oenRtdXJ4cXhiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc5OTgwNDAsImV4cCI6MjEwMzU3NDA0MH0._4cbbbtLuqu2EQcEJpudRhHKGfLrKqJ7Tqe_ggfZQnc",
+        "EXPO_PUBLIC_PROJECT_ID": "b7864c52-1ef0-44b4-95f4-ff4cbf9eca9a",
+        "EXPO_PUBLIC_GEMINI_API_KEY": "your_gemini_api_key"
+      }
+    },
+    "production": {
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://dzhpsqwiwohztmurxqxb.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR6aHBzcXdpd29oenRtdXJ4cXhiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc5OTgwNDAsImV4cCI6MjEwMzU3NDA0MH0._4cbbbtLuqu2EQcEJpudRhHKGfLrKqJ7Tqe_ggfZQnc",
+        "EXPO_PUBLIC_PROJECT_ID": "b7864c52-1ef0-44b4-95f4-ff4cbf9eca9a",
+        "EXPO_PUBLIC_GEMINI_API_KEY": "your_gemini_api_key"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

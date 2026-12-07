@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment files — NEVER commit actual keys
+.env
+.env.local
+.env.*.local
+
+# Expo
+.expo/
+
+# Build outputs
+dist/
+web-build/
+
+# Metro
+.metro-health-check*
+
+# MacOS
+.DS_Store
+
+# EAS
+.eas/
+
+# Android
+android/
+android-local.properties

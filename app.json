@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "HASS",
+    "slug": "hass-app",
+    "scheme": "hass",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "HASS needs your location during emergencies.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "HASS needs your location even when app is closed to send SOS.",
+        "NSContactsUsageDescription": "Access trusted contacts for emergency alerts."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0A"
+      },
+      "package": "com.hass.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION",
+        "WAKE_LOCK",
+        "VIBRATE",
+        "POST_NOTIFICATIONS",
+        "CALL_PHONE",
+        "READ_CONTACTS",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "HASS needs background location for SOS."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b7864c52-1ef0-44b4-95f4-ff4cbf9eca9a"
+      }
+    },
+    "owner": "sid_kelvin"
+  }
+}
