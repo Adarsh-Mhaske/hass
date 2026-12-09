@@ -16,6 +16,14 @@
 
 ---
 
+## 🎬 Product Promo Video (2-Min HD)
+
+[![HASS Promo Video Preview](promo-video/hass-promo-preview.gif)](https://github.com/Adarsh-Mhaske/hass/blob/main/promo-video/hass-promo.mp4)
+
+> **▶ [Watch Full 2-Minute HD Promo Video (with Audio)](https://github.com/Adarsh-Mhaske/hass/blob/main/promo-video/hass-promo.mp4)** • *(Click the preview or link above to open GitHub's video player)*
+
+---
+
 ## 📂 Project Directory Structure
 
 ```text
